@@ -1,4 +1,4 @@
-# Hi, I'm Nishant Deshmukh 👋
+# Hi, I'm Nishant Ninad Deshmukh 👋
 
 🚀 Cyber Security Undergraduate | Developer | AI & Secure Systems Enthusiast  
 
